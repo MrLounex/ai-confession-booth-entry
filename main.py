@@ -1,3 +1,4 @@
+"""AI Confession Booth entry: writes one confession sentence."""
 import os
 
 LINE = (
